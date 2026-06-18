@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: Arial, sans-serif;
+
+    background: #f2f2f2;
+}
+
+/* LOGIN PAGE */
+
+.login-page{
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+}
+
+.login-container{
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+/* Logo */
+
+.logo img{
+
+    width: 450px;
+
+    height: auto;
+
+    object-fit: contain;
+
+    margin-bottom: 30px;
+}
+
+/* Box */
+
+.login-box{
+
+    width: 650px;
+
+    background: #fff;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Title */
+
+.login-box h2{
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+    font-size: 38px;
+
+    font-weight: bold;
+}
+
+/* Label */
+
+.login-box label{
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    margin-top: 15px;
+
+    font-size: 18px;
+
+    font-weight: 500;
+}
+
+.login-box label span{
+
+    color: red;
+}
+
+/* Input */
+
+.login-box input{
+
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background: #f4f4f4;
+
+    font-size: 17px;
+
+    margin-bottom: 15px;
+
+    outline: none;
+}
+
+/* Button */
+
+.login-box button{
+
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background: #0d4bcf;
+
+    color: white;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 20px;
+}
+
+.login-box button:hover{
+
+    background: #003db5;
+}
+
+/* Bottom text */
+
+.bottom-text{
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    font-size: 16px;
+}
+
+.bottom-text a{
+
+    color: #0d4bcf;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.bottom-text a:hover{
+
+    text-decoration: underline;
+}
+
+/* Error */
+
+.error{
+
+    color: red;
+
+    text-align: center;
+
+    margin-top: 15px;
+}
